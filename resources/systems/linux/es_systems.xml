@@ -2,6 +2,15 @@
 <!-- This is the ES-DE Frontend game systems configuration file for Linux -->
 <systemList>
     <system>
+        <name>2-xl</name>
+        <fullname>2-XL</fullname>
+        <path>%ROMPATH%/2-xl</path>
+        <extension>.zip .ZIP</extension>
+        <command label="Twixel">%EMULATOR_RETROARCH% -L %CORE_RETROARCH%/twixel_libretro.so %ROM%</command>
+        <platform>2-xl</platform>
+        <theme>2-xl</theme>
+    </system>
+    <system>
         <name>3do</name>
         <fullname>3DO Interactive Multiplayer</fullname>
         <path>%ROMPATH%/3do</path>
