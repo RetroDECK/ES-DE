@@ -73,7 +73,7 @@ make -j${JOBS}
 make install DESTDIR=AppDir
 cd AppDir
 ln -s usr/bin/es-de AppRun
-ln -s usr/share/pixmaps/es-de.svg .
+ln -s es-app/assets/org.es_de.frontend.svg .
 ln -s usr/share/applications/org.es_de.frontend.desktop .
 ln -s es-de.svg .DirIcon
 cd usr/bin
