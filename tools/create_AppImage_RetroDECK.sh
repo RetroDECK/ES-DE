@@ -74,7 +74,6 @@ make install DESTDIR=AppDir
 cd AppDir
 ln -s usr/bin/es-de AppRun
 ln -s usr/share/applications/org.es_de.frontend.desktop .
-ln -s usr/share/icons/hicolor/scalable/apps/org.es_de.frontend.svg .DirIcon
 cd usr/bin
 ln -s ../share/es-de/resources .
 ln -s ../share/es-de/themes .
