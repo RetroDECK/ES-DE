@@ -25,7 +25,7 @@ fi
 
 if [ ! -f appimagetool-x86_64.AppImage ]; then
   echo -e "Can't find appimagetool-x86_64.AppImage, downloading the latest version...\n"
-  wget "https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage"
+  wget "https://github.com/pkgforge-dev/appimagetool-uruntime/releases/download/continuous/appimagetool-x86_64.AppImage"
 fi
 
 chmod a+x appimagetool-x86_64.AppImage
@@ -73,9 +73,8 @@ make -j${JOBS}
 make install DESTDIR=AppDir
 cd AppDir
 ln -s usr/bin/es-de AppRun
-ln -s es-app/assets/org.es_de.frontend.svg .
 ln -s usr/share/applications/org.es_de.frontend.desktop .
-ln -s es-de.svg .DirIcon
+ln -s usr/share/icons/hicolor/scalable/apps/org.es_de.frontend.svg .DirIcon
 cd usr/bin
 ln -s ../share/es-de/resources .
 ln -s ../share/es-de/themes .
