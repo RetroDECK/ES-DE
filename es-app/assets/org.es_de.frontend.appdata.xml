@@ -25,19 +25,19 @@
     <screenshots>
         <screenshot type="default">
             <caption>ES-DE System View</caption>
-            <image type="source" width="1280" height="720">https://gitlab.com/es-de/emulationstation-de/-/raw/master/images/es-de_system_view.png</image>
+            <image type="source" width="1280" height="720">https://git.es-de.org/application/es-de-frontend/raw/branch/stable-3.5/images/es-de_system_view.png</image>
         </screenshot>
         <screenshot>
             <caption>ES-DE Gamelist View</caption>
-            <image type="source" width="1280" height="720">https://gitlab.com/es-de/emulationstation-de/-/raw/master/images/es-de_gamelist_view.png</image>
+            <image type="source" width="1280" height="720">https://git.es-de.org/application/es-de-frontend/raw/branch/stable-3.5/images/es-de_gamelist_view.png</image>
         </screenshot>
         <screenshot>
             <caption>ES-DE Scraper</caption>
-            <image type="source" width="1280" height="720">https://gitlab.com/es-de/emulationstation-de/-/raw/master/images/es-de_scraper_running.png</image>
+            <image type="source" width="1280" height="720">https://git.es-de.org/application/es-de-frontend/raw/branch/stable-3.5/images/es-de_scraper_running.png</image>
         </screenshot>
         <screenshot>
             <caption>ES-DE Theme Support</caption>
-            <image type="source" width="1280" height="720">https://gitlab.com/es-de/emulationstation-de/-/raw/master/images/es-de_ui_theme_support.png</image>
+            <image type="source" width="1280" height="720">https://git.es-de.org/application/es-de-frontend/raw/branch/stable-3.5/images/es-de_ui_theme_support.png</image>
         </screenshot>
     </screenshots>
     <releases>
